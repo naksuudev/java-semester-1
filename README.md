@@ -1,12 +1,9 @@
 # Java Semester 1
 
-A collection of Java exercises and projects from Semester 1, organised by topic.
+A collection of Java exercises and projects from Semester 1.
 
-## Repository contents
+## Planned organisation
 
-The organised source collection is currently provided as **[java-semester-1-organized.zip](./java-semester-1-organized.zip)**.
-
-Inside the archive:
 - `01-fundamentals/` — first programs, input/output, and operators
 - `02-control-flow/` — selection, switch statements, and loops
 - `03-methods-and-arrays/` — user-defined methods and arrays
@@ -17,11 +14,8 @@ Inside the archive:
 - `08-miscellaneous/` — remaining small exercises
 - `09-study-notes/` — programming revision notes
 
-## Cleanup
+## Repository status
 
-- Original Java source content is preserved.
-- Exact duplicate source files are included once.
-- Compiled `.class` files and Eclipse workspace metadata are excluded.
-- Some source files are incomplete, commented out, or have class/file-name mismatches. They are retained as study material and may need fixes before compiling.
+The repository setup and Java/Eclipse `.gitignore` are committed. The source files from the supplied ZIP have **not** been uploaded yet, so the folders above are the organisation plan rather than existing directories.
 
-Extract the ZIP to browse the source files by topic.
+When the source files are added, compiled `.class` files and Eclipse workspace metadata will be excluded. Original Java source should be preserved; exact duplicates can be consolidated.
