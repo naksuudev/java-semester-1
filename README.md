@@ -1,21 +1,29 @@
 # Java Semester 1
 
-A collection of Java exercises and projects from Semester 1.
+A collection of Java exercises and coursework from Semester 1, grouped by topic.
 
-## Planned organisation
+## Source organisation
 
-- `01-fundamentals/` — first programs, input/output, and operators
-- `02-control-flow/` — selection, switch statements, and loops
-- `03-methods-and-arrays/` — user-defined methods and arrays
-- `04-math-and-random/` — Math and Random examples
-- `05-oop-and-structured-programs/` — class-based and structured exercises
-- `06-practice-and-assessments/` — HOT, quiz, and applied practice programs
-- `07-file-handling-project/` — traffic fine project and its text data
-- `08-miscellaneous/` — remaining small exercises
-- `09-study-notes/` — programming revision notes
+The original ZIP has been organised into these folders:
 
-## Repository status
+- `01-fundamentals/` — basic syntax, variables, input/output, and operators
+- `02-control-flow/` — selection, switch statements, repetition, and loops
+- `03-methods-and-arrays/` — methods, arrays, and temperature exercises
+- `04-math-and-random/` — Math and Random practice
+- `05-practice-and-labs/` — smaller lab and practice programs
+- `06-hot-quizzes-and-assessments/` — HOT, quiz, and assessment programs
+- `07-mini-projects/traffic-fine-system/` — traffic fine system and its text data
+- `08-study-notes/` — programming revision notes
 
-The repository setup and Java/Eclipse `.gitignore` are committed. The source files from the supplied ZIP have **not** been uploaded yet, so the folders above are the organisation plan rather than existing directories.
+## Cleanup
 
-When the source files are added, compiled `.class` files and Eclipse workspace metadata will be excluded. Original Java source should be preserved; exact duplicates can be consolidated.
+- Original Java source contents are preserved.
+- Compiled `.class` files and Eclipse metadata are excluded.
+- One exact duplicate of `RC26131_Vegetable.java` was consolidated.
+- Both distinct `Waterusage.java` versions are retained separately.
+- The traffic fine project's text data files are retained.
+- Incomplete and commented-out exercises are kept as study material.
+
+Some original files may need corrections before they compile independently. No source logic was changed during organisation.
+
+> The organised source archive is available as a separate download in the accompanying ChatGPT conversation.
