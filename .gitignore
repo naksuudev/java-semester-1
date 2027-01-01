@@ -1,6 +1,2 @@
-*.class
 bin/
-.settings/
-.project
-.classpath
-.DS_Store
+*.class

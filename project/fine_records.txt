@@ -1,0 +1,5 @@
+22,Speeding,390.0
+swy23,Speeding,1584.0000000000002
+12344,Red Light,120.0
+saas123,Speeding,153.60000000000002
+abc123,Speeding,248.0
